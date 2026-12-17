@@ -1,0 +1,9 @@
+{
+  "name": "bias-kitchenette",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bia's Kitchenette — Smart Fridge Scanner, AI Chef & Dietary Intelligence",
+  "engines": {
+    "node": ">=18"
+  }
+}
